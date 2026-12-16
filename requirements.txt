@@ -1,0 +1,12 @@
+pandas
+pdfplumber
+scikit-learn
+numpy
+pytesseract
+pdf2image
+Pillow
+streamlit==1.32.0
+fpdf
+plotly
+sentence-transformers
+tabula-py

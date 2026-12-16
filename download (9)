@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.save
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+data/logs/*
+!data/logs/.gitkeep
+data/reports/*
+!data/reports/.gitkeep
+data/temp_uploads/*
+!data/temp_uploads/.gitkeep
+data/dynamic_rules/*
+!data/dynamic_rules/.gitkeep
+.pytest_cache/
